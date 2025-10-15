@@ -2,6 +2,7 @@ import { Link, useLocation } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Menu, X, GraduationCap } from "lucide-react";
 import { useState } from "react";
+import { ENROLLMENT_URL } from "@/config/enrollment";
 
 export default function Navbar() {
   const [location] = useLocation();
@@ -39,8 +40,14 @@ export default function Navbar() {
           </div>
 
           <div className="hidden md:block">
-            <Button size="default" data-testid="button-enroll">
-              Enroll Now
+            <Button 
+              size="default" 
+              data-testid="button-enroll"
+              asChild
+            >
+              <a href={ENROLLMENT_URL} target="_blank" rel="noopener noreferrer">
+                Enroll Now
+              </a>
             </Button>
           </div>
 
@@ -72,8 +79,15 @@ export default function Navbar() {
                 {link.label}
               </Link>
             ))}
-            <Button className="w-full" size="default" data-testid="button-mobile-enroll">
-              Enroll Now
+            <Button 
+              className="w-full" 
+              size="default" 
+              data-testid="button-mobile-enroll"
+              asChild
+            >
+              <a href={ENROLLMENT_URL} target="_blank" rel="noopener noreferrer">
+                Enroll Now
+              </a>
             </Button>
           </div>
         </div>

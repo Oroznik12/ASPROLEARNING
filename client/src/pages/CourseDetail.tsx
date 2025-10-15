@@ -13,6 +13,7 @@ import {
   AccordionTrigger,
 } from "@/components/ui/accordion";
 import { usePrice } from "@/hooks/usePrice";
+import { ENROLLMENT_URL } from "@/config/enrollment";
 
 export default function CourseDetail() {
   const [, params] = useRoute("/course/:slug");
@@ -103,8 +104,15 @@ export default function CourseDetail() {
                   {convertAndFormat(course.price)}
                 </div>
                 <EnrollmentStats enrolledCount={course.enrolledCount} />
-                <Button className="w-full mt-6" size="lg" data-testid="button-enroll-now">
-                  Enroll Now
+                <Button 
+                  className="w-full mt-6" 
+                  size="lg" 
+                  data-testid="button-enroll-now"
+                  asChild
+                >
+                  <a href={`${ENROLLMENT_URL}?course=${course.slug}`} target="_blank" rel="noopener noreferrer">
+                    Enroll Now
+                  </a>
                 </Button>
                 <p className="text-center text-sm text-muted-foreground mt-4">
                   30-day money-back guarantee
@@ -202,8 +210,16 @@ export default function CourseDetail() {
           <p className="text-lg mb-8 opacity-90">
             Join {course.enrolledCount.toLocaleString()} enthusiastic learners who have already started their journey with this course
           </p>
-          <Button size="lg" variant="secondary" className="text-base px-8" data-testid="button-enroll-footer">
-            Start Learning Today
+          <Button 
+            size="lg" 
+            variant="secondary" 
+            className="text-base px-8" 
+            data-testid="button-enroll-footer"
+            asChild
+          >
+            <a href={`${ENROLLMENT_URL}?course=${course.slug}`} target="_blank" rel="noopener noreferrer">
+              Start Learning Today
+            </a>
           </Button>
         </div>
       </div>
