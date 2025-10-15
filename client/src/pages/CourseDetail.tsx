@@ -183,13 +183,13 @@ export default function CourseDetail() {
       <div className="bg-primary text-primary-foreground py-16">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="font-serif font-bold text-3xl mb-4">
-            Ready to Advance Your Career?
+            Ready to Transform Your Career?
           </h2>
           <p className="text-lg mb-8 opacity-90">
-            Join {course.enrolledCount.toLocaleString()} students who have already enrolled in this course
+            Join {course.enrolledCount.toLocaleString()} enthusiastic learners who have already started their journey with this course
           </p>
           <Button size="lg" variant="secondary" className="text-base px-8" data-testid="button-enroll-footer">
-            Enroll Now
+            Start Learning Today
           </Button>
         </div>
       </div>

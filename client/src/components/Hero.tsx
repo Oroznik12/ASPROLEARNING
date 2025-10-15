@@ -7,11 +7,11 @@ export default function Hero() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-28">
         <div className="text-center max-w-4xl mx-auto">
           <h1 className="font-serif font-bold text-4xl sm:text-5xl lg:text-6xl text-foreground mb-6">
-            Advance Your Career with{" "}
-            <span className="text-primary">Professional Certifications</span>
+            Transform Your Future with{" "}
+            <span className="text-primary">World-Class Certifications</span>
           </h1>
           <p className="text-lg sm:text-xl text-muted-foreground mb-8 max-w-2xl mx-auto">
-            Master industry-leading certifications in Project Management, Business Analysis, IT Service Management, and more. Join thousands of certified professionals worldwide.
+            Unlock your potential with industry-leading certifications in Project Management, Business Analysis, IT Service Management, and more. Join a global community of enthusiastic learners achieving excellence.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center mb-16">
             <Button size="lg" className="text-base px-8" data-testid="button-browse-courses">

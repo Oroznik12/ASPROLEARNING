@@ -9,10 +9,10 @@ export default function Footer() {
           <div>
             <div className="flex items-center gap-2 mb-4">
               <GraduationCap className="h-8 w-8 text-primary" />
-              <span className="font-serif font-bold text-xl">ProCertify</span>
+              <span className="font-serif font-bold text-xl">ASPRO Learns</span>
             </div>
             <p className="text-sm text-muted-foreground">
-              Empowering professionals with world-class certification training and career advancement opportunities.
+              Empowering enthusiastic learners with world-class professional certification training and transformative career advancement opportunities.
             </p>
           </div>
 
@@ -63,7 +63,7 @@ export default function Footer() {
             <ul className="space-y-3 text-sm text-muted-foreground">
               <li className="flex items-center gap-2">
                 <Mail className="h-4 w-4" />
-                <span>info@procertify.com</span>
+                <span>info@asprolearns.com</span>
               </li>
               <li className="flex items-center gap-2">
                 <Phone className="h-4 w-4" />
@@ -78,7 +78,7 @@ export default function Footer() {
         </div>
 
         <div className="pt-8 border-t text-center text-sm text-muted-foreground">
-          <p>&copy; {new Date().getFullYear()} ProCertify. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} ASPRO Learns. All rights reserved.</p>
         </div>
       </div>
     </footer>

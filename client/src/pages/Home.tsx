@@ -42,7 +42,7 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
             <h2 className="font-serif font-bold text-3xl sm:text-4xl mb-4">
-              Why Choose ProCertify?
+              Why Choose ASPRO Learns?
             </h2>
           </div>
 

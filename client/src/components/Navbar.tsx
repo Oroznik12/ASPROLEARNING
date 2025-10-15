@@ -20,7 +20,7 @@ export default function Navbar() {
         <div className="flex items-center justify-between h-16">
           <Link href="/" className="flex items-center gap-2 hover-elevate active-elevate-2 -ml-2 pl-2 pr-3 py-1 rounded-md">
             <GraduationCap className="h-8 w-8 text-primary" />
-            <span className="font-serif font-bold text-xl">ProCertify</span>
+            <span className="font-serif font-bold text-xl">ASPRO Learns</span>
           </Link>
 
           <div className="hidden md:flex items-center gap-8">
