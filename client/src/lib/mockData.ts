@@ -1,5 +1,10 @@
 // TODO: remove mock functionality
 import { Course, Testimonial } from "@shared/schema";
+import projectManagementImg from "@assets/stock_images/project_management_t_82488231.jpg";
+import businessAnalysisImg from "@assets/stock_images/business_analysis_da_236bd0f1.jpg";
+import itServiceImg from "@assets/stock_images/it_service_managemen_77ae8c82.jpg";
+import dataAnalysisImg from "@assets/stock_images/data_analysis_laptop_feb364e0.jpg";
+import agileScrumImg from "@assets/stock_images/agile_scrum_team_mee_2338469e.jpg";
 
 export const mockCourses: Course[] = [
   {
@@ -13,7 +18,7 @@ export const mockCourses: Course[] = [
     level: "Intermediate",
     enrolledCount: 3247,
     price: "$1,299",
-    imageUrl: null,
+    imageUrl: projectManagementImg,
   },
   {
     id: "2",
@@ -26,7 +31,7 @@ export const mockCourses: Course[] = [
     level: "Advanced",
     enrolledCount: 1876,
     price: "$1,499",
-    imageUrl: null,
+    imageUrl: businessAnalysisImg,
   },
   {
     id: "3",
@@ -39,7 +44,7 @@ export const mockCourses: Course[] = [
     level: "Beginner",
     enrolledCount: 4521,
     price: "$799",
-    imageUrl: null,
+    imageUrl: itServiceImg,
   },
   {
     id: "4",
@@ -52,7 +57,7 @@ export const mockCourses: Course[] = [
     level: "Intermediate",
     enrolledCount: 892,
     price: "$1,199",
-    imageUrl: null,
+    imageUrl: projectManagementImg,
   },
   {
     id: "5",
@@ -65,7 +70,7 @@ export const mockCourses: Course[] = [
     level: "Intermediate",
     enrolledCount: 5683,
     price: "$999",
-    imageUrl: null,
+    imageUrl: dataAnalysisImg,
   },
   {
     id: "6",
@@ -78,7 +83,7 @@ export const mockCourses: Course[] = [
     level: "Advanced",
     enrolledCount: 2134,
     price: "$1,599",
-    imageUrl: null,
+    imageUrl: businessAnalysisImg,
   },
   {
     id: "7",
@@ -91,7 +96,7 @@ export const mockCourses: Course[] = [
     level: "Beginner",
     enrolledCount: 6842,
     price: "$699",
-    imageUrl: null,
+    imageUrl: agileScrumImg,
   },
   {
     id: "8",
@@ -104,7 +109,7 @@ export const mockCourses: Course[] = [
     level: "Intermediate",
     enrolledCount: 3456,
     price: "$899",
-    imageUrl: null,
+    imageUrl: projectManagementImg,
   },
   {
     id: "9",
@@ -117,7 +122,7 @@ export const mockCourses: Course[] = [
     level: "Advanced",
     enrolledCount: 1567,
     price: "$1,399",
-    imageUrl: null,
+    imageUrl: projectManagementImg,
   },
 ];
 

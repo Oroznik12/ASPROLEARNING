@@ -12,10 +12,12 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion";
+import { usePrice } from "@/hooks/usePrice";
 
 export default function CourseDetail() {
   const [, params] = useRoute("/course/:slug");
   const course = mockCourses.find((c) => c.slug === params?.slug);
+  const { convertAndFormat } = usePrice();
 
   if (!course) {
     return (
@@ -86,7 +88,7 @@ export default function CourseDetail() {
             <div>
               <Card className="p-6 sticky top-20">
                 <div className="text-3xl font-bold mb-6" data-testid="text-course-price">
-                  {course.price}
+                  {convertAndFormat(course.price)}
                 </div>
                 <EnrollmentStats enrolledCount={course.enrolledCount} />
                 <Button className="w-full mt-6" size="lg" data-testid="button-enroll-now">

@@ -1,10 +1,19 @@
 import { Button } from "@/components/ui/button";
 import { BookOpen, Users, Award, TrendingUp } from "lucide-react";
+import heroImage from "@assets/stock_images/modern_office_meetin_a83b6c75.jpg";
 
 export default function Hero() {
   return (
-    <div className="relative bg-gradient-to-br from-primary/10 via-background to-background">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-28">
+    <div className="relative overflow-hidden">
+      <div className="absolute inset-0 z-0">
+        <img 
+          src={heroImage} 
+          alt="Professional learning environment" 
+          className="w-full h-full object-cover"
+        />
+        <div className="absolute inset-0 bg-gradient-to-r from-background/95 via-background/80 to-background/70" />
+      </div>
+      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-28">
         <div className="text-center max-w-4xl mx-auto">
           <h1 className="font-serif font-bold text-4xl sm:text-5xl lg:text-6xl text-foreground mb-6">
             Transform Your Future with{" "}

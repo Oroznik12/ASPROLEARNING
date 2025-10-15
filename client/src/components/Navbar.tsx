@@ -2,6 +2,7 @@ import { Link, useLocation } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Menu, X, GraduationCap } from "lucide-react";
 import { useState } from "react";
+import CurrencySelector from "@/components/CurrencySelector";
 
 export default function Navbar() {
   const [location] = useLocation();
@@ -38,7 +39,8 @@ export default function Navbar() {
             ))}
           </div>
 
-          <div className="hidden md:block">
+          <div className="hidden md:flex items-center gap-4">
+            <CurrencySelector />
             <Button size="default" data-testid="button-enroll">
               Enroll Now
             </Button>

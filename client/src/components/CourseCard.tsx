@@ -4,17 +4,31 @@ import { Button } from "@/components/ui/button";
 import { Clock, Users, BarChart3 } from "lucide-react";
 import { Link } from "wouter";
 import type { Course } from "@shared/schema";
+import { usePrice } from "@/hooks/usePrice";
 
 interface CourseCardProps {
   course: Course;
 }
 
 export default function CourseCard({ course }: CourseCardProps) {
+  const { convertAndFormat } = usePrice();
+
   return (
     <Card className="overflow-hidden hover-elevate transition-transform duration-200 hover:scale-[1.02]">
-      <div className="h-48 bg-gradient-to-br from-primary/20 to-primary/5 flex items-center justify-center relative">
-        <div className="text-6xl opacity-20">📚</div>
-        <Badge className="absolute top-4 right-4" data-testid={`badge-category-${course.id}`}>
+      <div className="h-48 bg-gradient-to-br from-primary/20 to-primary/5 flex items-center justify-center relative overflow-hidden">
+        {course.imageUrl ? (
+          <>
+            <img 
+              src={course.imageUrl} 
+              alt={course.title} 
+              className="w-full h-full object-cover"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-background/60 to-transparent" />
+          </>
+        ) : (
+          <div className="text-6xl opacity-20">📚</div>
+        )}
+        <Badge className="absolute top-4 right-4 z-10" data-testid={`badge-category-${course.id}`}>
           {course.category}
         </Badge>
       </div>
@@ -41,7 +55,7 @@ export default function CourseCard({ course }: CourseCardProps) {
         </div>
         <div className="flex items-center justify-between gap-4">
           <div className="font-bold text-2xl text-foreground" data-testid={`text-course-price-${course.id}`}>
-            {course.price}
+            {convertAndFormat(course.price)}
           </div>
           <Link href={`/course/${course.slug}`}>
             <Button size="default" data-testid={`button-view-details-${course.id}`}>
