@@ -68,6 +68,18 @@ export default function CourseDetail() {
               <h1 className="font-serif font-bold text-4xl mb-4" data-testid="text-course-title">
                 {course.title}
               </h1>
+              
+              {course.imageUrl && (
+                <div className="mb-6 rounded-lg overflow-hidden">
+                  <img 
+                    src={course.imageUrl} 
+                    alt={course.title}
+                    className="w-full h-64 object-cover"
+                    data-testid="img-course-detail"
+                  />
+                </div>
+              )}
+              
               <p className="text-lg text-muted-foreground mb-6" data-testid="text-course-description">
                 {course.fullDescription}
               </p>
